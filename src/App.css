@@ -1,38 +1,103 @@
 .App {
-  text-align: center;
+  width: fit-content;
+  margin: 200px auto;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.predStyle {
+  color: red;
+  padding-left: 83px;
+  padding-top: 39px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+.divStyle {
+  gap: 15px;
+  background-color: #87CEEB;  
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  margin-bottom: 10px; 
+  padding-left: 62px; 
+  height: 100px;    
 }
 
-.App-link {
-  color: #61dafb;
+.box {
+  height: 174px;  
+  padding: 10px;
+  border: 2px solid #87CEEB;          
+  border-bottom-left-radius: 10px ;  
+  border-bottom-right-radius: 10px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;  
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.box1 {
+  gap: 10px;
+  width: 277px;
+  display: flex;
+  padding: 10px;
+  border: 2px solid #87CEEB;
+  border-radius: 3px;
+  border-bottom-left-radius: 10px ;  
+  border-bottom-right-radius: 10px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  justify-content: center;
+  margin-top: 15px;
   }
-  to {
-    transform: rotate(360deg);
-  }
+
+
+.settings{
+  margin-top: 16px;
+}
+.first_div {
+
+  display: flex;
+  gap: 18px;
+
+}
+
+.second_div {
+
+  display: flex;
+  gap: 14px;
+  padding-top: 18px;
+  margin-top: -48px;
+  
+}
+
+
+.input_style1 {
+  width: 55px;
+  height: 12px;
+  text-align: center;
+  margin-top: 22px; 
+
+ 
+}
+
+
+.input_style2 {
+  width: 55px;
+  height: 12px;
+  text-align: center;
+  margin-top: 23px; 
+
+ 
+}
+.err_input_style {
+  width: 55px;
+  text-align: center;
+  border: 1px solid red;
+  background-color: rgba(255, 0, 0, 0.382); 
+  height: 12px;
+  margin-top: 25px;
+}
+
+.pStyle{
+  padding-left: 83px;
+  padding-top: 36px;
+
 }
